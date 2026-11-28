@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+    <h2><i class="bi bi-shield-fill"></i> Superman</h2>
+
+    <p>Real name: Clark Kent</p>
+    <p>Home planet: Krypton</p>
+    <p>Superpowers: Flight, superhuman strength and heat vision.</p>
+
+    <p>Superman is a superhero who protects Earth and 
+    fights against evil.</p>
+
+    <a href="{{ url_for('superheroes.superheroes') }}">
+        Back to all superheroes
+    </a>
+
+{% endblock %}
